@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bokor&family=Pacifico&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=WDXL+Lubrifont+TC&display=swap');
+body{
+font-family: Arial, Helvetica, sans-serif;
+}
+/*lista de seletores deixa o codigo um pouco menor*/
+h1, h2{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: rgb(87, 190, 194);
+
+}
+
+.box1 {
+    background-color: rgb(0, 0, 0);
+    color: brown;
+    width: 400px;
+    height: 400px;
+    margin: 100px;
+    padding: 10px;
+    font-family: "Pacifico", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+/*essa tag vai mudar a minha fonte de site*/
+.box2 {
+    background-color: rgb(8, 4, 253);
+    color: rgb(194, 19, 19);
+    width: 400px;
+    height: 400px;
+    margin: 100px;
+    padding: 10px;
+    font-family: "WDXL Lubrifont TC", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.box3 {
+    background-color: blueviolet;
+    color: aliceblue;
+    width: 400px;
+    height: 400px;
+    margin: 100px;
+    padding: 10px;
+    font-family: "Bokor", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    
+}
+/* medidas de fontes
+(px,cm,mm,em,vw,vh,%)
+
+
+*/
+.h{
+    font-size: 26px;
+    text-decoration: overline;
+    text-align: justify;
+    text-indent: 40px;
+}
+.j{
+    font-size: 2em;
+}
+.k{
+    font-size:200% ;
+}

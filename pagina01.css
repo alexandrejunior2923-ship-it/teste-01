@@ -1,0 +1,25 @@
+/*Uma pseudo-clase é uma palavra-chave adicionanda a seletores que especifica um estado especial do elemento selecionando*/
+.box01{
+    background-color: rgb(20, 35, 161);
+    width: 250px;
+    color: rgb(204, 178, 31);
+    height: 200px;
+}
+/*hover é uma pseudo-clase que muda algo quando o usuario mexe*/
+.box01:hover{
+    background-color: brown;
+    width: 300px;
+    height: 300px;
+    padding: 30px;
+    padding-left: 40px;
+}
+.F:hover{
+    background-color: aqua;
+}
+div > p{
+     display: none;
+}
+div:hover > p{
+    display: inline;
+    color: rgb(79, 180, 133);
+}
